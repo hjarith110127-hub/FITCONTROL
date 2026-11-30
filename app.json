@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "FITCONTROL",
+    "slug": "fitcontrol",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fitcontrol.app"
+    },
+    "android": {
+      "package": "com.fitcontrol.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "FITCONTROL",
+      "shortName": "FITCONTROL",
+      "themeColor": "#101D2D",
+      "backgroundColor": "#101D2D",
+      "display": "standalone",
+      "orientation": "portrait",
+      "description": "Plataforma privada para gestionar entrenamientos, alimentación y seguimiento personal.",
+      "lang": "es-CO"
+    }
+  }
+}
